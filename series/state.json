@@ -1,0 +1,13 @@
+{
+  "updated": "2026-12-08",
+  "next_part": 2,
+  "characters": {
+    "Anu": "junior developer in a small room in Kochi, works late, laptop",
+    "Hari": "senior developer (Hari chettan), calm mentor, appears by phone/at the desk"
+  },
+  "voice": {"provider": "ElevenLabs", "voice_id": "JIvJh3EXj64IfmuvX7gI", "name": "Pranav", "model": "eleven_v4", "free_chars_per_month": 10000, "reset_note": "monthly; next reset about 2026-12-22"},
+  "flow": {"project": "Dec 08 - 21:38", "project_id": "e28caba1-2c7d-49e0-80d9-2f985a6931ce", "model": "Veo 3.1 Lite 720p", "credits_per_8s_clip": 10, "note": "open this project, read the Part 1 prompts for the exact character descriptions and reuse them word for word"},
+  "parts": {
+    "1": {"title": "AI-യോട് എങ്ങനെ ചോദിക്കണം? (ലക്ഷ്യം / സംഭവിക്കുന്നത് / ശ്രമിച്ചത്)", "status": "delivered_awaiting_approval", "mode": "voiced", "posted": false, "storyboard": "series/part01/storyboard.json"}
+  }
+}
