@@ -29,6 +29,15 @@
       "clips": 17,
       "credits_used": 408,
       "posted": false
+    },
+    "2": {
+      "title": "മേഘത്തിലെ iPhone",
+      "status": "script_ready_waiting_for_credits",
+      "clips": 11,
+      "credits_needed": 314,
+      "flow_credits_seen": 272,
+      "flow_reset": "2026-12-11 23:08 (as shown in Flow)",
+      "posted": false
     }
   },
   "current_series": {
