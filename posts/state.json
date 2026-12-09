@@ -30,6 +30,14 @@
       "bucket": "TRUTH",
       "format": "single",
       "idea": "3 SECONDS - glowing emerald glass hourglass, customers falling and shattering (53% abandon >3s, Google)",
+      "status": "rejected - wrong greens/glow, weak type"
+    },
+    {
+      "date": "2026-12-09",
+      "bucket": "TRUTH",
+      "format": "single",
+      "idea": "Travertine statue of a young man, arms crossed, waiting for a lime loading ring with '3 SECONDS' inside; THEY HAVE. (53% abandon >3s, Google)",
+      "hero": "travertine statue young man + lime loading ring",
       "status": "delivered_awaiting_approval"
     }
   ]

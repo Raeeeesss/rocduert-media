@@ -33,27 +33,33 @@ Read this before making any Rocduert image post. The goal: a post a human creati
 
 **Format mix:** about 4 single images and 3 carousels (2–3 slides) per week. Carousel when the insight needs steps; single when one metaphor says it all. Carousel slide 1 = hook, last slide = takeaway + soft CTA.
 
-## 3. Look — dark, realistic, glowing glass (Mohammed's choice, Dec 9 — replaces the drawn style)
+## 3. Look — Rocduert premium dark poster (Mohammed's choice, Dec 9 — replaces everything earlier)
 
-- Premium dark agency-poster look: deep green → near-black background (#093221 → #0F1720), faint grid, grain.
-- ONE hero object as a photorealistic 3D render with glowing translucent emerald glass + brushed gold, cinematic rim light, particles/shards (e.g. glass hourglass, glass key, glass chess piece, marble statue, astronaut, megaphone, magnet, crown, rocket — invent new ones every day; never reuse a reference's exact object+pose).
-- Typography: huge condensed headline in Anton (one word/number in gold #E6C56E with glow), a green pill kicker above, a bold Plus Jakarta Sans line below; optional giant outlined "ghost" word behind the object; one real stat or insight in a corner when it helps.
-- Small cream R-mark + "Rocduert" top-left, tags top-right, glass-outline CTA pill bottom-left, rocduert.com bottom-right.
-- References he shares (dark purple/blue agency posts with statues, chess, astronauts, VR, puzzle pieces) show the QUALITY and FEEL only — never copy their objects, compositions or lines.
-- Size: 1080×1350 (4:5) singles; carousel slides 1080×1350 exported as images + a combined PDF.
+Brand language taken from rocduert.com: dark forest-green sections with a felt/paper texture, cream text, brass-gold italic serif accents, and a LIME neon glow line (#D9EE3A) — plus 3D objects in forest green, brass, travertine, ceramic, leather.
 
-## 4. Colour — ONLY these
+**Quality bar = his reference posts** (dark agency posters): what makes them good —
+1. ONE big hero character or object, photoreal 3D, filling 55–70 % of the frame (statue-like characters, astronauts, robots, hands, iconic objects). Here: invent ORIGINAL characters/objects in travertine/marble, brass, forest-green glass — never their statues/astronaut/chess/VR compositions.
+2. Depth layering: a giant outlined "ghost" word BEHIND the subject (cut the subject out and put it on top), headline in front at the bottom over a dark fade.
+3. Typography mix: huge heavy grotesque (Archivo 900, tight -0.045em) or condensed (Anton) + an elegant Playfair Display italic line in brass with underline (site style) + small Plus Jakarta Sans copy; one lime-highlighted word with glow; lime pill kicker.
+4. One accent colour with real light: lime glow lights the subject.
+5. Thin meta bar at top: R-mark + Rocduert | "Coded to innovate" | "Web · Apps · AI", hairline rule under it; cream CTA pill bottom-left; ROCDUERT.COM tracked bottom-right.
+6. Paper grain over everything (soft-light), vignette.
+
+Workflow: generate the hero in ChatGPT on a plain dark-green background (no text) → download → cut the subject out with a colour/luminance key (numpy+scipy: keep the largest bright component, blur edge 1.5px) → HTML layers: bg image, ghost word, cutout, bottom fade, grain, type.
+
+## 4. Colour — ONLY these (from rocduert.com)
 
 | Role | Hex |
 |---|---|
-| Ink (text, lines) | #0F1720 |
-| Cream paper (background) | #F1EDE6 (also #FAFAF7, #F7F6F3) |
-| Brand green | #1F7A4C, light #35A86A |
-| Deep greens | #093221, #163626 |
-| Gold accent (sparingly) | #E6C56E |
-| Muted sage | #C5D8CD, #DCE3DF |
+| Background forest greens | #093221, #0B1D14, #132B1E, #163626, #173B28 |
+| Cream (text, light surfaces) | #F1EDE6, #FAFAF7 |
+| Brass / gold (italic serif accents, metal) | #E6C56E |
+| Lime glow (neon lines, highlight word, pill) | #D9EE3A |
+| Brand green (small details) | #1F7A4C |
+| Muted sage (small copy) | #C5D8CD, #DCE3DF |
+| Ink | #0F1720 |
 
-No other colours. Tell the image model the palette explicitly and say "no other colours". Reject images with stray reds/blues/oranges. Final layout check: sample the colours.
+No other colours (no emerald-glass greens like #35A86A as the main glow, no purple/blue/red).
 
 ## 5. Copy
 
