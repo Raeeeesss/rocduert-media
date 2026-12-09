@@ -54,6 +54,15 @@
       "format": "single",
       "idea": "Website Running On Hamster Power? (exhausted hamster in glass wheel powering a loading browser)",
       "hero": "hamster in glass wheel",
+      "status": "rejected - same background/layout as the ghost post"
+    },
+    {
+      "date": "2026-12-09",
+      "bucket": "TRUTH",
+      "format": "single",
+      "layout": "L3",
+      "idea": "Is Your Website Running On Hamster Power? (dark green, centred headline, arrow labels)",
+      "hero": "hamster in glass wheel + laptop loading",
       "status": "delivered_awaiting_approval"
     }
   ]

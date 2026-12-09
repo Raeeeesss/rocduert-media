@@ -33,17 +33,50 @@ Read this before making any Rocduert image post. The goal: a post a human creati
 
 **Format mix:** about 4 single images and 3 carousels (2–3 slides) per week. Carousel when the insight needs steps; single when one metaphor says it all. Carousel slide 1 = hook, last slide = takeaway + soft CTA.
 
-## 3. Look — MASTER REFERENCE = posts/style_ref_master.png (Mohammed's own "Leads Ghosting You?" post). Overrides everything else.
+## 3. Look — brand QUALITY + COLOURS from his posts, LAYOUT different every day
 
-Copy its STYLE exactly, never its subject:
-- Soft off-white/cream background with a sage-green glow from one side, flowing green dotted wave lines, one frosted-glass card/window, a small cursor or UI detail.
-- ONE cute, photoreal 3D character/object that literally ACTS OUT the headline pun (ghost = leads ghosting you; hamster in a wheel = website running on hamster power). The object is the joke. If you can't explain the link in 3 words, find a better object.
-- Headline: 2–3 short lines, bold dark green-black geometric sans; one word in a thin outlined box, one word in a soft light-green rounded highlight box; a tiny side line ending in bold "Rocduert."
-- Nothing else: no meta bars, no ghost words, no stat blocks, no gold, no neon, no dark collage.
+Brand references (quality, colour, render style — NOT layout): posts/style_ref_master.png (ghost, light), posts/style_ref_dino.png (cream crumpled paper), posts/style_ref_plane.png (dark forest green). What they share: photoreal premium 3D hero, soft cinematic studio light, contact shadows, mint rim/glow, paper grain, Manrope ExtraBold headlines, the palette in section 4. What changes every post: background, layout, text placement.
 
-Idea/quality bar (agency posters he shared — learn the THINKING, never copy): snail with rocket boosters = "Scale Your Business Faster"; robot hands with puzzle pieces = "Breaking Brand Tone"; 3D figure pulling another up a ledge = "Brand Up"; hourglass = "Still Waiting"; sleepy sloth at a laptop = "Your Brand Isn't Boring"; half-fresh/half-rotten pomegranate = "Posting vs Marketing". More: https://in.pinterest.com/pin/1128785094134258316/ (open in his Chrome; robots block web fetch).
+The hero must ACT OUT the headline (ghost = ghosting, hamster in a wheel = hamster-powered website, snail with rockets = scale faster, puzzle pieces = brand tone, figure pulling another up = brand up, sloth = boring, half-rotten pomegranate = posting vs marketing). Learn the thinking from the agency references; never copy their subjects. More: https://in.pinterest.com/pin/1128785094134258316/ (open in his Chrome).
 
-WORKFLOW (this is how the master post was made): in his Chrome open chatgpt.com, attach posts/style_ref_master.png with the "Attach photos" file input (file_upload tool, from a copy under /home/claude), and ask ChatGPT for the WHOLE poster including the text: "same style, colours, lighting, background and typography as the attached post", then the exact headline lines (which word boxed, which highlighted), the side line, and the hero character acting out the pun. Download at full size, check spelling letter by letter (regenerate once if wrong), crop to 4:5 and resize to 1080x1350. Do not rebuild typography in HTML unless ChatGPT spells it wrong twice.
+### Layout library (rotate — never the same layout or the same background two posts in a row; log layout id in state.json)
+- L1 Light gradient + glass card: cream→sage glow, headline top-left with one boxed word + one lime-highlight word, side line, hero centre (ghost post).
+- L2 Cream crumpled paper + labels: logo bar top, hero centre with two hand-written labels and arrows (before/after), big two-line headline bottom centre (dino post).
+- L3 Dark forest-green + centred headline top: 3-line centred headline with a lime highlight box, hero lower middle with hand-written arrow labels, one-line takeaway bottom centre (hamster v2).
+- L4 Dark green split: headline left column, hero right, thin glowing curve, service icons row along the bottom (paper-plane post).
+- L5 Torn paper: cream paper with torn deep-green edges top-right/bottom, headline top-left with a deep-green highlight word, quote line with a green bar, hero bottom-right (giraffe post).
+- L6 Huge stacked condensed headline on the left (4–5 lines, alternating lime/cream words), character on the right looking at it, dotted arrow, small swipe pill.
+- L7 Diagonal bold headline on the right, hero object on the left at an angle, dark background with glow spill.
+- L8 Big centred headline in the upper half + a pill sub-line, hero at the bottom on a dark floor with one soft glow side.
+- L9 Split comparison: one object split in two (good half / bad half), labels both sides, question line in a pill at the bottom, light background.
+- L10 Two hands / two objects entering from the bottom corners meeting in the middle, headline top-left with one highlighted line, thin grid.
+- L11 Carousel slide: big number tab top-left (1, 2, 3), headline with one highlighted word, product/hero bottom-right, swipe pill bottom-left.
+
+### Workflow (how his posts were made)
+1. In his Chrome open chatgpt.com, attach the brand references (style_ref_master.png + style_ref_dino.png + style_ref_plane.png, copied under /home/claude) with the "Attach photos" input. If the palette is not already in that chat, first ask (no image): "give me the exact HEX palette, closest Google font and shared style rules of these 3 posts" and compare it with section 4.
+2. Then ask for the WHOLE poster in one go: "use exactly that palette, Manrope ExtraBold and those style rules, but a DIFFERENT layout: <chosen layout description>", exact headline lines (which word in which box), labels, bottom line ending "with Rocduert.", the hero acting out the pun, "keep the top-left corner empty, no logos, no other text". Avoid typing # hex codes in the prompt (they turn into slow chips that freeze the page); use the colour NAMES ChatGPT listed.
+3. Download at full size, check every word letter by letter, crop to 4:5, resize 1080x1350, overlay the real cream (dark bg) or ink (light bg) R-mark + "Rocduert" (Plus Jakarta Sans 700, 27px) in the empty top-left corner.
+
+## 4. Colour — ONLY these (his posts; pixel-sampled and confirmed by ChatGPT's own analysis, Dec 9)
+
+| Name | Hex | Use |
+|---|---|---|
+| Deep Forest Green | #103427 (≈#113226) | dark backgrounds |
+| Dark Emerald | #062018 (≈#0C241C) | dark edges, shadows |
+| Rocduert Green | #004020 (≈#094C2F) | green headline text on light |
+| Deep green boxes | #1B3920 / #1C3D32 | highlight boxes, pills, torn paper |
+| Muted Sage | #405C4F | transitions, soft shadows |
+| Lime Sage | #B5D58A (≈#B7D386) | highlight box behind a word |
+| Soft Mint | #D9F0DA / #CAF0CE | glows, outlines, light accent words |
+| Pale Mint Green | #C5E8D3 | ambient glow |
+| Green Wave | #A7C7B1 | dotted waves, particles |
+| Emerald Glow | #477F69 | background glow on light posts |
+| Warm Cream | #F2EEE8 | light backgrounds |
+| Paper Ivory | #EAE5DE (≈#E9E0D7) | paper texture |
+| Ink Black | #111714 | text |
+| Soft White | #F5F5F0 | text/logo on dark |
+
+NOT allowed: gold/brass, neon yellow-lime, saturated neon green, emerald #35A86A, purple, blue, red, orange. Font: Manrope ExtraBold 800 (headlines), SemiBold 600 / Medium 500 (small text).
 
 ## 5. Copy
 
