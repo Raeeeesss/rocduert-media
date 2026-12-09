@@ -22,7 +22,8 @@
       "bucket": "TRUTH",
       "format": "single",
       "idea": "Your competitor isn't better. They're just easier to find. (two identical shops, map pin)",
-      "status": "in_progress"
+      "status": "delivered_awaiting_approval",
+      "note": "drawn with rough.js (ChatGPT tab froze)"
     }
   ]
 }
