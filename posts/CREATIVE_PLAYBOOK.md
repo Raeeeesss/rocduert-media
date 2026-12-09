@@ -33,12 +33,13 @@ Read this before making any Rocduert image post. The goal: a post a human creati
 
 **Format mix:** about 4 single images and 3 carousels (2–3 slides) per week. Carousel when the insight needs steps; single when one metaphor says it all. Carousel slide 1 = hook, last slide = takeaway + soft CTA.
 
-## 3. Look — "drawn, kidilam"
+## 3. Look — dark, realistic, glowing glass (Mohammed's choice, Dec 9 — replaces the drawn style)
 
-- Hand-drawn editorial illustration (New Yorker / Monocle cartoon feel): confident ink linework, flat fills, paper grain, charming small details, Kerala-flavoured everyday scenes when they fit.
-- Or: clever object metaphor rendered in a soft 3D/clay style — only if the idea is stronger that way.
-- Headline set in Playfair Display (serif, big) with one key word highlighted; small text in Plus Jakarta Sans.
-- Layout: illustration owns 55–65 % of the canvas; generous margins; small Rocduert R-mark + name top-left; "rocduert.com" small at the bottom.
+- Premium dark agency-poster look: deep green → near-black background (#093221 → #0F1720), faint grid, grain.
+- ONE hero object as a photorealistic 3D render with glowing translucent emerald glass + brushed gold, cinematic rim light, particles/shards (e.g. glass hourglass, glass key, glass chess piece, marble statue, astronaut, megaphone, magnet, crown, rocket — invent new ones every day; never reuse a reference's exact object+pose).
+- Typography: huge condensed headline in Anton (one word/number in gold #E6C56E with glow), a green pill kicker above, a bold Plus Jakarta Sans line below; optional giant outlined "ghost" word behind the object; one real stat or insight in a corner when it helps.
+- Small cream R-mark + "Rocduert" top-left, tags top-right, glass-outline CTA pill bottom-left, rocduert.com bottom-right.
+- References he shares (dark purple/blue agency posts with statues, chess, astronauts, VR, puzzle pieces) show the QUALITY and FEEL only — never copy their objects, compositions or lines.
 - Size: 1080×1350 (4:5) singles; carousel slides 1080×1350 exported as images + a combined PDF.
 
 ## 4. Colour — ONLY these

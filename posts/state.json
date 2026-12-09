@@ -22,8 +22,15 @@
       "bucket": "TRUTH",
       "format": "single",
       "idea": "Your competitor isn't better. They're just easier to find. (two identical shops, map pin)",
-      "status": "delivered_awaiting_approval",
+      "status": "superseded - he wants dark glowing-glass realistic style",
       "note": "drawn with rough.js (ChatGPT tab froze)"
+    },
+    {
+      "date": "2026-12-09",
+      "bucket": "TRUTH",
+      "format": "single",
+      "idea": "3 SECONDS - glowing emerald glass hourglass, customers falling and shattering (53% abandon >3s, Google)",
+      "status": "delivered_awaiting_approval"
     }
   ]
 }
