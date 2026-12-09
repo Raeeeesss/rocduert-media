@@ -33,33 +33,17 @@ Read this before making any Rocduert image post. The goal: a post a human creati
 
 **Format mix:** about 4 single images and 3 carousels (2–3 slides) per week. Carousel when the insight needs steps; single when one metaphor says it all. Carousel slide 1 = hook, last slide = takeaway + soft CTA.
 
-## 3. Look — Rocduert premium dark poster (Mohammed's choice, Dec 9 — replaces everything earlier)
+## 3. Look — MASTER REFERENCE = posts/style_ref_master.png (Mohammed's own "Leads Ghosting You?" post). Overrides everything else.
 
-Brand language taken from rocduert.com: dark forest-green sections with a felt/paper texture, cream text, mint/soft-lime accents (see section 4 — section 4 overrides any colour named elsewhere) — plus 3D objects in forest green, brass, travertine, ceramic, leather.
+Copy its STYLE exactly, never its subject:
+- Soft off-white/cream background with a sage-green glow from one side, flowing green dotted wave lines, one frosted-glass card/window, a small cursor or UI detail.
+- ONE cute, photoreal 3D character/object that literally ACTS OUT the headline pun (ghost = leads ghosting you; hamster in a wheel = website running on hamster power). The object is the joke. If you can't explain the link in 3 words, find a better object.
+- Headline: 2–3 short lines, bold dark green-black geometric sans; one word in a thin outlined box, one word in a soft light-green rounded highlight box; a tiny side line ending in bold "Rocduert."
+- Nothing else: no meta bars, no ghost words, no stat blocks, no gold, no neon, no dark collage.
 
-**Quality bar = his reference posts** (dark agency posters): what makes them good —
-1. ONE big hero character or object, photoreal 3D, filling 55–70 % of the frame (statue-like characters, astronauts, robots, hands, iconic objects). Here: invent ORIGINAL characters/objects in cream marble, crumpled paper, deep-green glass or ceramic — never their statues/astronaut/chess/VR compositions.
-2. Depth layering: a giant outlined "ghost" word BEHIND the subject (cut the subject out and put it on top), headline in front at the bottom over a dark fade.
-3. Typography mix: huge heavy grotesque (Archivo 900, tight -0.045em) or condensed (Anton) + an elegant Playfair Display italic line in mint #CAF0CE with underline + small Plus Jakarta Sans copy; one soft-lime #B7D386 highlighted word with glow; soft-lime pill kicker.
-4. One accent colour with real light: mint/soft-lime glow lights the subject.
-5. Thin meta bar at top: R-mark + Rocduert | "Coded to innovate" | "Web · Apps · AI", hairline rule under it; cream CTA pill bottom-left; ROCDUERT.COM tracked bottom-right.
-6. Paper grain over everything (soft-light), vignette.
+Idea/quality bar (agency posters he shared — learn the THINKING, never copy): snail with rocket boosters = "Scale Your Business Faster"; robot hands with puzzle pieces = "Breaking Brand Tone"; 3D figure pulling another up a ledge = "Brand Up"; hourglass = "Still Waiting"; sleepy sloth at a laptop = "Your Brand Isn't Boring"; half-fresh/half-rotten pomegranate = "Posting vs Marketing". More: https://in.pinterest.com/pin/1128785094134258316/ (open in his Chrome; robots block web fetch).
 
-Workflow: generate the hero in ChatGPT on a plain dark-green background (no text) → download → cut the subject out with a colour/luminance key (numpy+scipy: keep the largest bright component, blur edge 1.5px) → HTML layers: bg image, ghost word, cutout, bottom fade, grain, type.
-
-## 4. Colour — ONLY these (sampled pixel-by-pixel from Rocduert's own Instagram posts, Dec 9 — Mohammed's rule)
-
-| Role | Hex |
-|---|---|
-| Dark background greens (bottle green, with crumpled-paper texture) | #0C241C, #113226, #1A4032, #081D17 |
-| Deep green (torn paper, highlight boxes, pills, headline green) | #1B3920, #1C3D32, #1E3C2F, #2C482F, #094C2F |
-| Cream paper (crumpled paper texture) | #E9E0D7, #F0E8E0, #E2DED3 |
-| Mint (glow, light accent text) | #CAF0CE |
-| Soft lime (highlight word, pill, ring/glow core) | #B7D386 |
-| Muted sage (waves, small details) | #3D5B4C, #4E6948 |
-| Ink text | #141B12, #141617 |
-
-NOT allowed: brass/gold, neon yellow-lime #D9EE3A, emerald #35A86A, purple, blue, red. Paper texture (crumpled cream paper or crumpled dark-green paper) is part of the brand — always use it. Both light (cream crumpled paper + torn deep-green edges) and dark (crumpled bottle-green) posters are on-brand; rotate them.
+WORKFLOW (this is how the master post was made): in his Chrome open chatgpt.com, attach posts/style_ref_master.png with the "Attach photos" file input (file_upload tool, from a copy under /home/claude), and ask ChatGPT for the WHOLE poster including the text: "same style, colours, lighting, background and typography as the attached post", then the exact headline lines (which word boxed, which highlighted), the side line, and the hero character acting out the pun. Download at full size, check spelling letter by letter (regenerate once if wrong), crop to 4:5 and resize to 1080x1350. Do not rebuild typography in HTML unless ChatGPT spells it wrong twice.
 
 ## 5. Copy
 
