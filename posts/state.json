@@ -1,0 +1,28 @@
+{
+  "timezone": "Asia/Kolkata",
+  "default_post_time": "20:00",
+  "last_created_date": "2026-12-09",
+  "history": [
+    {
+      "date": "2026-12-09",
+      "bucket": "NEWS",
+      "format": "single",
+      "idea": "iPhone app without a Mac (Expo Simulators)",
+      "status": "rejected - not feed style"
+    },
+    {
+      "date": "2026-12-09",
+      "bucket": "TRUTH",
+      "format": "single",
+      "idea": "Your shop closes at 9 PM. Your website doesn't.",
+      "status": "rejected - not creative enough"
+    },
+    {
+      "date": "2026-12-09",
+      "bucket": "TRUTH",
+      "format": "single",
+      "idea": "Your competitor isn't better. They're just easier to find. (two identical shops, map pin)",
+      "status": "in_progress"
+    }
+  ]
+}
