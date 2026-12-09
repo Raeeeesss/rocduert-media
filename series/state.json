@@ -1,13 +1,49 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "next_part": 2,
   "characters": {
     "Anu": "junior developer in a small room in Kochi, works late, laptop",
     "Hari": "senior developer (Hari chettan), calm mentor, appears by phone/at the desk"
   },
-  "voice": {"provider": "ElevenLabs", "voice_id": "JIvJh3EXj64IfmuvX7gI", "name": "Pranav", "model": "eleven_v4", "free_chars_per_month": 10000, "reset_note": "monthly; next reset about 2026-12-22"},
-  "flow": {"project": "Dec 08 - 21:38", "project_id": "e28caba1-2c7d-49e0-80d9-2f985a6931ce", "model": "Veo 3.1 Lite 720p", "credits_per_8s_clip": 10, "note": "open this project, read the Part 1 prompts for the exact character descriptions and reuse them word for word"},
+  "voice": {
+    "provider": "ElevenLabs",
+    "voice_id": "JIvJh3EXj64IfmuvX7gI",
+    "name": "Pranav",
+    "model": "eleven_v4",
+    "free_chars_per_month": 10000,
+    "reset_note": "monthly; next reset about 2026-12-22"
+  },
+  "flow": {
+    "project": "Dec 08 - 21:38",
+    "project_id": "e28caba1-2c7d-49e0-80d9-2f985a6931ce",
+    "model": "Veo 3.1 Lite 720p",
+    "credits_per_8s_clip": 10,
+    "note": "open this project, read the Part 1 prompts for the exact character descriptions and reuse them word for word"
+  },
   "parts": {
-    "1": {"title": "AI-യോട് എങ്ങനെ ചോദിക്കണം? (ലക്ഷ്യം / സംഭവിക്കുന്നത് / ശ്രമിച്ചത്)", "status": "delivered_awaiting_approval", "mode": "voiced", "posted": false, "storyboard": "series/part01/storyboard.json"}
-  }
+    "1": {
+      "title": "Mac ഇല്ല",
+      "status": "delivered_awaiting_approval",
+      "delivered": "2026-12-09",
+      "duration_s": 109.7,
+      "clips": 17,
+      "credits_used": 408,
+      "posted": false
+    }
+  },
+  "current_series": {
+    "name": "Mac ഇല്ലാതെ",
+    "bible_doc": "5844aaa0-1ccf-4c2e-8dfc-ffe9b86282d5",
+    "flow_project": "Dec 09 - 02:49",
+    "flow_project_id": "131b70c9-5e14-40d8-aa56-89e835a11362",
+    "model": "Gemini Omni 1.2 Flash (24 credits per 8 s clip)",
+    "characters": [
+      "Arjun",
+      "Raghavan",
+      "Fathima",
+      "Sreedevi"
+    ],
+    "pipeline": "pipeline_v2/"
+  },
+  "old_series_retired": "Series 1 (Anu & Hari, AI-for-developers, Flow Veo + ElevenLabs) was rejected on 2026-12-09 and replaced by this series"
 }

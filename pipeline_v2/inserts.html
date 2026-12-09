@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:JK;src:url(fonts/plus-jakarta-sans-latin-400-normal.ttf);font-weight:400}
+@font-face{font-family:JK;src:url(fonts/plus-jakarta-sans-latin-600-normal.ttf);font-weight:600}
+@font-face{font-family:JK;src:url(fonts/plus-jakarta-sans-latin-700-normal.ttf);font-weight:700}
+@font-face{font-family:PF;src:url(fonts/playfair-display-latin-700-normal.ttf);font-weight:700}
+@font-face{font-family:ML;src:url(fonts/noto-sans-malayalam-malayalam-400-normal.ttf);font-weight:400}
+@font-face{font-family:ML;src:url(fonts/noto-sans-malayalam-malayalam-600-normal.ttf);font-weight:600}
+@font-face{font-family:AN;src:url(fonts/anek-malayalam-malayalam-600-normal.ttf);font-weight:600}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#000;font-family:JK,ML,sans-serif;-webkit-font-smoothing:antialiased}
+.scene{position:absolute;inset:0;display:none}
+/* phone screens fill the frame like a screen recording, slight glow + grain added later */
+.status{height:96px;display:flex;align-items:center;justify-content:space-between;padding:0 54px;font:600 34px JK;color:#E9EDEF}
+/* notes */
+#notes{background:#1C1C1E}
+#notes .hdr{padding:20px 54px 0;font:600 40px JK;color:#E5B53A}
+#notes .title{padding:30px 54px 10px;font:700 76px JK;color:#fff}
+#notes .date{padding:0 54px 40px;font:400 32px JK;color:#8E8E93}
+#notes .line{padding:0 54px;font:400 58px/1.6 JK,ML;color:#F2F2F7;white-space:pre}
+#notes .line b{font-weight:700}
+.caret{display:inline-block;width:5px;height:62px;background:#E5B53A;vertical-align:-10px;margin-left:4px}
+/* chat */
+#chat{background:#0B141A}
+#chat .top{height:150px;background:#1F2C34;display:flex;align-items:center;gap:26px;padding:0 34px}
+#chat .av{width:92px;height:92px;border-radius:50%;background:linear-gradient(135deg,#d99a9a,#b56f86);display:flex;align-items:center;justify-content:center;font:700 40px JK;color:#fff}
+#chat .nm{font:600 42px JK;color:#E9EDEF}#chat .st{font:400 30px JK;color:#8696A0;margin-top:4px}
+#chat .body{position:absolute;top:246px;bottom:170px;left:0;right:0;padding:30px 34px;display:flex;flex-direction:column;justify-content:flex-end;gap:22px}
+.bin{align-self:flex-start;max-width:820px;background:#1F2C34;color:#E9EDEF;border-radius:0 26px 26px 26px;padding:24px 30px;font:400 40px/1.4 JK,ML}
+.vn{display:flex;align-items:center;gap:22px}
+.vn .pl{width:0;height:0;border-left:30px solid #8696A0;border-top:19px solid transparent;border-bottom:19px solid transparent}
+.vn .wave{display:flex;gap:6px;align-items:center}
+.vn .wave i{display:block;width:7px;border-radius:4px;background:#8696A0}
+.tm{font:400 26px JK;color:#8696A0;text-align:right;margin-top:6px}
+#chat .comp{position:absolute;left:24px;right:24px;bottom:40px;min-height:110px;background:#1F2C34;border-radius:56px;padding:26px 40px;font:400 42px/1.4 ML,JK;color:#E9EDEF;display:flex;align-items:center}
+#chat .comp .ph{color:#8696A0}
+#chat .send{position:absolute;right:30px;bottom:44px;width:104px;height:104px;border-radius:50%;background:#00A884}
+#chat .comp{right:150px}
+/* feed (laptop screen, dark) */
+#feed{background:#0E1116}
+#feed .col{position:absolute;left:90px;right:90px;top:0;bottom:0}
+.post{background:#161B22;border:1px solid #2A313A;border-radius:28px;padding:40px 42px;margin-bottom:36px}
+.post .who{display:flex;align-items:center;gap:22px;margin-bottom:26px}
+.post .ava{width:80px;height:80px;border-radius:50%;background:#2F3640}
+.post .n1{font:700 36px JK;color:#E6EDF3}.post .n2{font:400 30px JK;color:#7D8590}
+.post .tx{font:400 40px/1.5 JK;color:#C9D1D9}
+.card{border:1px solid #2A313A;border-radius:22px;overflow:hidden;margin-top:28px}
+.card .img{height:420px;background:radial-gradient(500px 300px at 30% 40%,#1f6feb33,transparent),linear-gradient(135deg,#0d1117,#1b2330);display:flex;align-items:center;justify-content:center}
+.phone{width:200px;height:400px;border-radius:40px;border:8px solid #3a4250;background:#0b0f14;box-shadow:0 0 60px #1f6feb44}
+.card .meta{padding:28px 32px;background:#0D1117}
+.card .dom{font:400 30px JK;color:#7D8590}.card .hl{font:700 48px/1.3 JK;color:#E6EDF3;margin-top:10px}
+.gray .tx{color:#6E7681}
+/* end */
+#end{background:#000;display:none;align-items:center;justify-content:center;flex-direction:column}
+#end .t{font:600 110px AN;color:#F1EDE6}
+#end .w{font:700 120px PF;color:#F1EDE6;letter-spacing:-.02em}
+#end .r{height:2px;background:rgba(241,237,230,.25);margin-top:34px}
+</style></head><body>
+
+<div class="scene" id="notes">
+  <div class="status"><span>8:03</span><span>●●● 4G ▮</span></div>
+  <div class="hdr">‹ Notes</div>
+  <div class="title">iPhone app</div>
+  <div class="date">Today, 8:03 PM</div>
+  <div id="notesTxt"></div>
+</div>
+
+<div class="scene" id="chat">
+  <div class="status"><span>1:12</span><span>●●● 4G ▮</span></div>
+  <div class="top"><div style="font:600 46px JK;color:#E9EDEF">‹</div><div class="av">F</div>
+    <div><div class="nm">Fathima's Kitchen</div><div class="st">last seen today at 11:58 pm</div></div></div>
+  <div class="body">
+    <div class="bin"><div class="vn"><div class="pl"></div><div class="wave" id="wave"></div><span style="font:400 30px JK;color:#8696A0">0:09</span></div><div class="tm">7:02 pm</div></div>
+    <div class="bin">Design kandu 😊 Project ningalkku thanne. iOS um venam ketto!<div class="tm">7:03 pm</div></div>
+  </div>
+  <div class="comp" id="comp"></div><div class="send"></div>
+</div>
+
+<div class="scene" id="feed"><div class="col" id="col">
+  <div class="post gray"><div class="who"><div class="ava"></div><div><div class="n1">dev.weekly</div><div class="n2">3h</div></div></div><div class="tx">10 VS Code shortcuts nobody uses but should.</div></div>
+  <div class="post gray"><div class="who"><div class="ava"></div><div><div class="n1">frontend_kochi</div><div class="n2">5h</div></div></div><div class="tx">Tailwind v5 migration notes from our team, thread below.</div></div>
+  <div class="post gray"><div class="who"><div class="ava"></div><div><div class="n1">code.malabar</div><div class="n2">6h</div></div></div><div class="tx">Anyone else's Android build failing after the Gradle update?</div></div>
+  <div class="post" id="target"><div class="who"><div class="ava" style="background:#1f6feb55"></div><div><div class="n1">React Native Daily</div><div class="n2">2h</div></div></div>
+    <div class="tx">Big one for Windows devs.</div>
+    <div class="card"><div class="img"><div class="phone"></div></div>
+      <div class="meta"><div class="dom">expo.dev</div><div class="hl">You don't need a Mac to develop iOS apps anymore</div></div></div></div>
+  <div class="post gray"><div class="who"><div class="ava"></div><div><div class="n1">uiux.kerala</div><div class="n2">8h</div></div></div><div class="tx">Portfolio review Saturday, DM to join.</div></div>
+</div></div>
+
+<div class="scene" id="end"><div id="e1" class="t">തുടരും</div><div id="e2" style="display:none;text-align:center"><div class="w">Rocduert</div><div class="r" id="er"></div></div></div>
+
+<script>
+const cl=(x,a,b)=>Math.max(a,Math.min(b,x)), ease=t=>1-Math.pow(1-t,3);
+const wave=document.getElementById('wave');[14,30,22,40,26,48,34,20,38,28,44,18,32,24,36,16,28,42,22,30].forEach(h=>{const i=document.createElement('i');i.style.height=h+'px';wave.appendChild(i)});
+const NOTE=["Mac ≈ 1,50,000","Savings  23,400","Balance  1,26,600 ?"];
+const DRAFT="Sorry Fathima, ഇപ്പോ Android മാത്രമേ പറ്റൂ…";
+function show(id){document.querySelectorAll('.scene').forEach(s=>s.style.display='none');const e=document.getElementById(id);e.style.display=(id==='end')?'flex':'block';}
+function render(mode,t){
+  show(mode==='chatdel'?'chat':mode);
+  if(mode==='notes'){ // 4 s: typing the three lines
+    const total=NOTE.join('\n'); const n=Math.floor(cl((t-0.3)/2.8,0,1)*total.length);
+    const s=total.slice(0,n).split('\n'); const blink=Math.floor(t*2)%2===0;
+    document.getElementById('notesTxt').innerHTML=s.map((l,i)=>`<div class="line">${i==0?'<b>'+l+'</b>':l}${i==s.length-1&&blink?'<span class="caret"></span>':''}</div>`).join('');
+  }
+  if(mode==='chat'){ // 4 s typing draft, holds, caret blinks
+    const n=Math.floor(cl((t-0.2)/2.6,0,1)*[...DRAFT].length);
+    const s=[...DRAFT].slice(0,n).join(''); const blink=Math.floor(t*2)%2===0;
+    document.getElementById('comp').innerHTML=(s||'<span class="ph">Message</span>')+(blink?'<span class="caret" style="background:#00A884;height:50px"></span>':'');
+  }
+  if(mode==='chatdel'){ // 3 s deleting
+    show('chat'); const L=[...DRAFT].length; const n=Math.floor((1-cl((t-0.4)/1.8,0,1))*L);
+    const s=[...DRAFT].slice(0,n).join(''); const blink=Math.floor(t*2)%2===0;
+    document.getElementById('comp').innerHTML=(s||'<span class="ph">Message</span>')+(blink?'<span class="caret" style="background:#00A884;height:50px"></span>':'');
+  }
+  if(mode==='feed'){ // 4 s scroll then stop on target
+    const col=document.getElementById('col'); const tgt=document.getElementById('target');
+    const stopY = tgt.offsetTop - 520; const p=ease(cl(t/2.2,0,1));
+    col.style.transform=`translateY(${(220 - (stopY+220)*p).toFixed(1)}px)`;
+    tgt.style.boxShadow = t>2.3?`0 0 0 ${Math.min(3,(t-2.3)*6).toFixed(1)}px #1f6feb88`:'none';
+  }
+  if(mode==='end'){ // 4.5 s: "തുടരും" 0-2.2, wordmark 2.2-4.5
+    const e1=document.getElementById('e1'), e2=document.getElementById('e2');
+    if(t<2.2){e1.style.display='block';e2.style.display='none';e1.style.opacity=cl(t/0.5,0,1)*cl((2.2-t)/0.4,0,1);}
+    else{e1.style.display='none';e2.style.display='block';const p=ease(cl((t-2.2)/0.7,0,1));e2.style.opacity=p;
+      document.getElementById('er').style.width=(ease(cl((t-2.6)/0.9,0,1))*300)+'px';}
+  }
+}
+window.render=render;
+</script></body></html>
