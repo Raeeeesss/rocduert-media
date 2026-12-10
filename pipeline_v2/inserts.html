@@ -56,6 +56,46 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#000;font-family
 #end .t{font:600 110px AN;color:#F1EDE6}
 #end .w{font:700 120px PF;color:#F1EDE6;letter-spacing:-.02em}
 #end .r{height:2px;background:rgba(241,237,230,.25);margin-top:34px}
+
+/* ---- Part 2 ---- */
+#term{background:#0C0C0C}
+#term .bar{height:120px;background:#1F1F1F;display:flex;align-items:center;padding:0 40px;gap:18px;font:600 34px JK;color:#CCC}
+#term .tab{background:#0C0C0C;padding:22px 34px;border-radius:14px 14px 0 0;margin-top:30px}
+#term .body{padding:60px 50px;font:400 46px/1.6 'DejaVu Sans Mono',monospace;color:#CCCCCC;white-space:pre-wrap}
+#term .ps{color:#3B8EEA}#term .cmd{color:#F2F2F2}
+#term .sp{color:#3B8EEA}
+#sim{background:#202124}
+.chrome{height:200px;background:#35363A}
+.chrome .tabs{height:90px;display:flex;align-items:flex-end;padding:0 24px}
+.chrome .t1{background:#202124;color:#E8EAED;font:500 30px JK;padding:22px 36px;border-radius:18px 18px 0 0;width:440px}
+.chrome .url{margin:14px 30px;height:76px;border-radius:38px;background:#202124}
+.stage{position:absolute;top:200px;left:0;right:0;bottom:0;display:flex;align-items:center;justify-content:center;background:radial-gradient(700px 500px at 50% 45%,#2b2f36,#18191c)}
+.iph{position:relative;width:620px;height:1300px;border-radius:96px;background:#0A0A0A;border:14px solid #2C2C2E;box-shadow:0 30px 120px rgba(0,0,0,.6);overflow:hidden}
+.iph .isl{position:absolute;top:28px;left:50%;transform:translateX(-50%);width:190px;height:54px;border-radius:30px;background:#000;z-index:5}
+.iph .scr{position:absolute;inset:0}
+.home{background:linear-gradient(160deg,#1e3c5a,#3a2a55 55%,#5a2f3f)}
+.home .grid{position:absolute;top:190px;left:52px;right:52px;display:grid;grid-template-columns:repeat(4,1fr);gap:46px 30px}
+.home .ic{width:108px;height:108px;border-radius:26px;background:rgba(255,255,255,.18)}
+.home .ic.app{background:linear-gradient(135deg,#F3C9A8,#C8735A);display:flex;align-items:center;justify-content:center;font:700 52px PF;color:#fff}
+.home .lb{font:500 20px JK;color:#fff;text-align:center;margin-top:10px;width:108px;white-space:nowrap;overflow:hidden}
+.boot{background:#000}
+.boot .ld{position:absolute;left:50%;top:50%;width:70px;height:70px;margin:-35px;border-radius:50%;border:7px solid #333;border-top-color:#EEE}
+.co{background:#FAF6F1}
+.co .hd{padding:110px 44px 26px;font:700 50px JK;color:#2B1D16}
+.co .it{margin:14px 44px;padding:28px;border-radius:24px;background:#fff;display:flex;justify-content:space-between;font:500 34px JK;color:#3A2A20;box-shadow:0 2px 10px rgba(0,0,0,.05)}
+.co .lab{margin:40px 44px 12px;font:600 28px JK;color:#8A7466}
+.co .fld{margin:0 44px;height:96px;border-radius:20px;border:3px solid #C8735A;background:#fff;font:500 40px JK;color:#2B1D16;display:flex;align-items:center;padding:0 28px}
+.co .pay{position:absolute;left:44px;right:44px;bottom:90px;height:110px;border-radius:26px;background:#2F7D4F;color:#fff;font:700 42px JK;display:flex;align-items:center;justify-content:center}
+.kb{position:absolute;left:0;right:0;bottom:0;height:560px;background:#D1D3D9;padding:26px 10px}
+.kb .row{display:flex;justify-content:center;gap:10px;margin-bottom:18px}
+.kb .k{width:52px;height:88px;border-radius:12px;background:#fff;box-shadow:0 2px 0 #898A8D;font:400 40px JK;color:#000;display:flex;align-items:center;justify-content:center}
+#meter{background:#0E1116}
+#meter .box{position:absolute;left:90px;right:90px;top:720px;background:#161B22;border:1px solid #2A313A;border-radius:30px;padding:56px 54px}
+#meter .l1{font:600 40px JK;color:#C9D1D9}
+#meter .tr{margin-top:46px;height:30px;border-radius:15px;background:#2A313A;overflow:hidden}
+#meter .fi{height:100%;background:#E5534B;border-radius:15px}
+#meter .l2{margin-top:30px;font:700 64px JK;color:#E5534B}
+#meter .l3{margin-top:8px;font:400 32px JK;color:#7D8590}
 </style></head><body>
 
 <div class="scene" id="notes">
@@ -88,6 +128,11 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#000;font-family
   <div class="post gray"><div class="who"><div class="ava"></div><div><div class="n1">uiux.kerala</div><div class="n2">8h</div></div></div><div class="tx">Portfolio review Saturday, DM to join.</div></div>
 </div></div>
 
+
+<div class="scene" id="term"><div class="bar"><div class="tab">Windows PowerShell</div></div><div class="body" id="termTxt"></div></div>
+<div class="scene" id="sim"><div class="chrome"><div class="tabs"><div class="t1">iOS Simulator</div></div><div class="url"></div></div>
+  <div class="stage"><div class="iph"><div class="isl"></div><div class="scr" id="simScr"></div></div></div></div>
+<div class="scene" id="meter"><div class="box"><div class="l1">Simulator minutes</div><div class="tr"><div class="fi" id="mfi"></div></div><div class="l2" id="mnum">22 / 60</div><div class="l3">minutes left this month</div></div></div>
 <div class="scene" id="end"><div id="e1" class="t">തുടരും</div><div id="e2" style="display:none;text-align:center"><div class="w">Rocduert</div><div class="r" id="er"></div></div></div>
 
 <script>
@@ -127,4 +172,23 @@ function render(mode,t){
   }
 }
 window.render=render;
+const CMD="eas simulator --platform ios";
+function homeHTML(){let h='<div class="scr home"><div class="grid">';for(let i=0;i<16;i++){h+= i==5?'<div><div class="ic app">F</div><div class="lb">Fathima\'s</div></div>':'<div><div class="ic"></div><div class="lb">&nbsp;</div></div>'}return h+'</div></div>';}
+function kbHTML(){const r=['qwertyuiop','asdfghjkl','zxcvbnm'];return '<div class="kb">'+r.map(x=>'<div class="row">'+[...x].map(c=>'<div class="k">'+c+'</div>').join('')+'</div>').join('')+'<div class="row"><div class="k" style="width:560px"></div></div></div>';}
+function coHTML(kbY){return '<div class="scr co"><div class="hd">Checkout</div><div class="it"><span>Brownie box ×2</span><span>₹900</span></div><div class="it"><span>Plum cake</span><span>₹650</span></div><div class="lab">Delivery note</div><div class="fld">Flat 4B|</div><div class="pay">Pay ₹1,550</div><div style="position:absolute;left:0;right:0;bottom:0;transform:translateY('+kbY+'px)">'+kbHTML()+'</div></div>';}
+const _r=render;
+window.render=function(mode,t){
+  if(mode==='recap'){ show('feed'); const col=document.getElementById('col'), tgt=document.getElementById('target'); col.style.transform=`translateY(${-(tgt.offsetTop-520)}px)`; tgt.style.boxShadow='0 0 0 3px #1f6feb88'; return; }
+  if(mode==='term'){ show('term'); const n=Math.floor(cl((t-0.4)/2.2,0,1)*CMD.length); const blink=Math.floor(t*2)%2===0;
+    let h='<span class="ps">PS C:\\Users\\arjun\\fathimas-kitchen&gt;</span> <span class="cmd">'+CMD.slice(0,n)+'</span>'+(t<3.0&&blink?'<span class="caret" style="background:#ccc;height:50px"></span>':'');
+    if(t>=3.0){const f='⠋⠙⠹⠸⠼⠴⠦⠧⠇⠏'; h+='\n\n<span class="sp">'+f[Math.floor(t*12)%10]+'</span>';}
+    document.getElementById('termTxt').innerHTML=h; return; }
+  if(mode==='sim'){ show('sim'); const s=document.getElementById('simScr');
+    if(t<2.2) s.innerHTML='<div class="scr boot">'+(t>0.6?'<div class="ld" style="transform:rotate('+(t*360)+'deg)"></div>':'')+'</div>';
+    else s.innerHTML=homeHTML().replace('class="scr home"','class="scr home" style="opacity:'+cl((t-2.2)/0.5,0,1)+'"'); return; }
+  if(mode==='checkout'){ show('sim'); const p=ease(cl((t-0.8)/0.6,0,1)); document.getElementById('simScr').innerHTML=coHTML(Math.round(600*(1-p))); return; }
+  if(mode==='meter'){ show('meter'); const v=60-38*ease(cl(t/1.2,0,1)); document.getElementById('mfi').style.width=(v/60*100)+'%'; document.getElementById('mnum').textContent=Math.round(v)+' / 60'; return; }
+  return _r(mode,t);
+};
+
 </script></body></html>
