@@ -29,7 +29,7 @@
       "clips": 17,
       "credits_used": 408,
       "posted": true,
-      "scheduled": "2026-12-10 IG Reel + YT Short 20:00 IST (Metricool 462006547, 462006734), LinkedIn 18:30 IST (Buffer 6b1a5b37eaf8fcd7acb103a4)",
+      "scheduled": "2026-12-10 IG Reel + YT Short 20:00 IST (Metricool 462006547, 462006734), LinkedIn 18:30 IST (Buffer 6b1a5b37eaf8fcd7acb103a4); Facebook Reel + Threads 20:00 (Metricool 462023609, 462023624)",
       "media_branch": "reel-20261210-part01 (re-encoded to 85 MB for GitHub's 100 MB limit, watermark kept)"
     },
     "2": {
@@ -46,7 +46,7 @@
       "delivered": "2026-12-10",
       "duration_s": 84.6,
       "clip_map": "studio-mcp-data/output/clips/p02_shNN.mp4 (sh02/03/08/15 were p02_xB/xC/xA/xD)",
-      "scheduled": "2026-12-11 IG Reel + YT Short 20:00 IST (Metricool 462007285, 462007746), LinkedIn 18:30 IST (Buffer 6b1a5b62563a660e27a66e22)",
+      "scheduled": "2026-12-11 IG Reel + YT Short 20:00 IST (Metricool 462007285, 462007746), LinkedIn 18:30 IST (Buffer 6b1a5b62563a660e27a66e22); Facebook Reel + Threads 20:00 (Metricool 462023634, 462023644)",
       "media_branch": "reel-20261211-part02"
     },
     "3": {
@@ -68,5 +68,6 @@
     ],
     "pipeline": "pipeline_v2/"
   },
-  "old_series_retired": "Series 1 (Anu & Hari, AI-for-developers, Flow Veo + ElevenLabs) was rejected on 2026-12-09 and replaced by this series"
+  "old_series_retired": "Series 1 (Anu & Hari, AI-for-developers, Flow Veo + ElevenLabs) was rejected on 2026-12-09 and replaced by this series",
+  "posting_networks": "Instagram Reel, Facebook Reel, Threads, YouTube Short (Metricool) + LinkedIn (Buffer); Windsor.ai has the same accounts (no TikTok connected)"
 }
