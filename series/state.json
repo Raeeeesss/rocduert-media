@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-10",
-  "next_part": 2,
+  "next_part": 3,
   "characters": {
     "Anu": "junior developer in a small room in Kochi, works late, laptop",
     "Hari": "senior developer (Hari chettan), calm mentor, appears by phone/at the desk"
@@ -32,30 +32,18 @@
     },
     "2": {
       "title": "മേഘത്തിലെ iPhone",
-      "status": "clips_generated_waiting_folder_access",
+      "status": "delivered_awaiting_approval",
       "clips": 11,
       "flow_reset": "2026-12-11 23:08 (as shown in Flow)",
       "posted": false,
       "credits_used": 264,
       "flow_credits_left": 58,
       "generated": "2026-12-10",
-      "do_not_regenerate": "All 11 clips exist in Flow project 'Dec 09 - 02:49' (top of the grid) and were downloaded at 720p to C:\\Users\\Izzath\\Downloads on 2026-12-10 around 10:55-11:05 IST (11 newest UUID .tmp files). Next run: copy, QA, assemble; generate nothing unless a clip fails QA.",
-      "download_order_and_flow_titles": [
-        "1 Woman delivers tea to son = sh07",
-        "2 Man talking on phone rain (close-up, glasses in hand) = sh11",
-        "3 Woman talking on phone = sh10",
-        "4 Man talking on phone in rain (medium, standing) = sh09",
-        "5 Fathima boxing brownies in bakery = sh12",
-        "6 Man tapping laptop touchpad = sh13",
-        "7 Man looking at laptop screen = sh03/08/15 (check by transcript)",
-        "8 Man reading laptop at night = sh02 or dialogue (check)",
-        "9 Man reading laptop at night = sh02 or dialogue (check)",
-        "10 Man types on laptop = sh04",
-        "11 Man speaking Malayalam at night = sh03/08/15 (check by transcript)"
-      ],
       "inserts": "pipeline_v2/inserts.html modes recap, term, sim, checkout, meter, end",
-      "edl": "pipeline_v2/assemble_p2.py (workdir /home/claude/p2; raw clips named p2_shNN.mp4)",
-      "blocker": "device folder access for C:\\Users\\Izzath\\Downloads and studio-mcp-data was requested and not yet allowed in the Claude desktop app"
+      "edl": "pipeline_v2/assemble_p2.py",
+      "delivered": "2026-12-10",
+      "duration_s": 84.6,
+      "clip_map": "studio-mcp-data/output/clips/p02_shNN.mp4 (sh02/03/08/15 were p02_xB/xC/xA/xD)"
     }
   },
   "current_series": {

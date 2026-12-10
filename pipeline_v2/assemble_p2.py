@@ -10,22 +10,22 @@ G_DAY   = "eq=contrast=1.03:saturation=0.92,vignette=PI/6"
 GRAIN   = "noise=alls=5:allf=t"
 
 # (name, source, in, out, grade, audio_target_LUFS or None for silent, kind)
-EDL = [  # Part 2; in/out points refined from the studio transcription timings
+EDL = [  # Part 2; in/out from studio transcription + silencedetect (10 Dec)
  ("01", "recap",   0.0, 3.0, "",      None, "ins"),
- ("02", "p2_sh02", 0.5, 6.0, G_NIGHT, -27, "clip"),
- ("03", "p2_sh03", 0.5, 7.5, G_NIGHT, -17, "clip"),
- ("04", "p2_sh04", 0.5, 6.0, G_NIGHT, -26, "clip"),
+ ("02", "p2_sh02", 0.5, 5.5, G_NIGHT, -27, "clip"),
+ ("03", "p2_sh03", 1.2, 7.2, G_NIGHT, -17, "clip"),
+ ("04", "p2_sh04", 0.6, 6.4, G_NIGHT, -26, "clip"),
  ("05", "term",    0.0, 4.5, "",      None, "ins"),
  ("06", "sim",     0.0, 4.5, "",      None, "ins"),
- ("07", "p2_sh07", 0.3, 7.6, G_NIGHT, -28, "clip"),
- ("08", "p2_sh08", 0.5, 7.0, G_NIGHT, -18, "clip"),
- ("09", "p2_sh09", 0.5, 7.5, G_DUSK,  -17, "clip"),
- ("10", "p2_sh10", 0.5, 6.5, G_DAY,   -17, "clip"),
- ("11", "p2_sh11", 0.5, 6.0, G_DUSK,  -17, "clip"),
- ("12", "p2_sh12", 0.5, 7.5, G_DAY,   -17, "clip"),
- ("13", "p2_sh13", 0.5, 6.0, G_NIGHT, -27, "clip"),
+ ("07", "p2_sh07", 0.3, 7.8, G_NIGHT, -28, "clip"),
+ ("08", "p2_sh08", 1.6, 7.4, G_NIGHT, -18, "clip"),
+ ("09", "p2_sh09", 0.6, 6.9, G_DUSK,  -17, "clip"),
+ ("10", "p2_sh10", 1.2, 5.6, G_DAY,   -17, "clip"),
+ ("11", "p2_sh11", 1.0, 5.6, G_DUSK,  -17, "clip"),
+ ("12", "p2_sh12", 0.6, 6.3, G_DAY,   -17, "clip"),
+ ("13", "p2_sh13", 0.5, 6.3, G_NIGHT, -27, "clip"),
  ("14", "checkout",0.0, 4.0, "",      None, "ins"),
- ("15", "p2_sh15", 0.5, 7.0, G_NIGHT, -18, "clip"),
+ ("15", "p2_sh15", 1.5, 5.6, G_NIGHT, -18, "clip"),
  ("16", "meter",   0.0, 3.0, "",      None, "ins"),
  ("17", "end",     0.0, 4.5, "",      None, "ins"),
 ]
