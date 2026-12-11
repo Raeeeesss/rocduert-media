@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "next_part": 3,
   "characters": {
     "Anu": "junior developer in a small room in Kochi, works late, laptop",
@@ -50,8 +50,14 @@
       "media_branch": "reel-20261211-part02"
     },
     "3": {
-      "status": "planned",
-      "note": "one-off run 2026-12-11 23:20 IST after Flow credit reset (trigger trig_01XGzkxdTQket6BqDo8vVBuL)"
+      "status": "script_written_awaiting_credits",
+      "note": "one-off run 2026-12-11 23:20 IST after Flow credit reset (trigger trig_01XGzkxdTQket6BqDo8vVBuL)",
+      "title": "60 മിനിറ്റ്",
+      "script": "bible sections 12-13 (written 2026-12-11 daily run)",
+      "clips_planned": 11,
+      "credits_needed": 314,
+      "flow_credits_seen": "108 at 2026-12-11 12:35 IST, reset 2026-12-11 23:08",
+      "demo_note": "demo on Arjun's laptop via cloud iPhone (simulator builds are unsigned, cannot install on a real iPhone)"
     }
   },
   "current_series": {
