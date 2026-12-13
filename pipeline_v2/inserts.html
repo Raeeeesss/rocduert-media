@@ -96,7 +96,23 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#000;font-family
 #meter .fi{height:100%;background:#E5534B;border-radius:15px}
 #meter .l2{margin-top:30px;font:700 64px JK;color:#E5534B}
 #meter .l3{margin-top:8px;font:400 32px JK;color:#7D8590}
+
+/* ---- Part 3 ---- */
+#code{background:#1E1E1E}
+#code .bar{height:130px;background:#252526;display:flex;align-items:flex-end;padding:0 30px}
+#code .tab{background:#1E1E1E;color:#E7E7E7;font:500 32px JK;padding:26px 40px;border-top:4px solid #3B8EEA}
+#code .body{padding:60px 0;font:400 34px/2.1 'DejaVu Sans Mono',monospace;color:#D4D4D4;white-space:pre}
+#code .ln{display:block;padding:0 24px}
+#code .ln i{font-style:normal;color:#6E7681;display:inline-block;width:64px}
+#code .hi{background:#264F3A}
+.g{color:#4EC9B0}.a{color:#9CDCFE}.q{color:#CE9178}
+.pill{position:absolute;right:40px;top:104px;z-index:9;font:600 30px JK;color:#E5534B;background:#161B22;border:1px solid #3a2a2c;border-radius:30px;padding:16px 28px}
+.ok{position:absolute;inset:0;background:#FAF6F1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:34px}
+.ok .c{width:190px;height:190px;border-radius:50%;background:#2F7D4F;color:#fff;font:700 110px JK;display:flex;align-items:center;justify-content:center}
+.ok .h{font:700 54px JK;color:#2B1D16}.ok .p{font:500 32px JK;color:#8A7466;text-align:center;line-height:1.6}
 </style></head><body>
+<div class="scene" id="code"><div class="bar"><div class="tab">Checkout.tsx</div></div><div class="body" id="codeTxt"></div></div>
+
 
 <div class="scene" id="notes">
   <div class="status"><span>8:03</span><span>●●● 4G ▮</span></div>
@@ -189,6 +205,33 @@ window.render=function(mode,t){
   if(mode==='checkout'){ show('sim'); const p=ease(cl((t-0.8)/0.6,0,1)); document.getElementById('simScr').innerHTML=coHTML(Math.round(600*(1-p))); return; }
   if(mode==='meter'){ show('meter'); const v=60-38*ease(cl(t/1.2,0,1)); document.getElementById('mfi').style.width=(v/60*100)+'%'; document.getElementById('mnum').textContent=Math.round(v)+' / 60'; return; }
   return _r(mode,t);
+};
+
+
+const _r3=window.render;
+function pill(t){let p=document.getElementById('pill'); if(!p){p=document.createElement('div');p.id='pill';p.className='pill';document.getElementById('sim').appendChild(p);} p.textContent=t;}
+window.render=function(mode,t){
+  if(mode==='meter3'){ show('meter'); document.getElementById('mfi').style.width=(22/60*100)+'%'; document.getElementById('mnum').textContent='22 / 60'; return; }
+  if(mode==='code'){ show('code');
+    const NEW="behavior=\"padding\""; const n=Math.floor(cl((t-1.0)/1.6,0,1)*NEW.length); const typed=NEW.slice(0,n); const blink=Math.floor(t*2)%2===0;
+    const L=[
+      '<span class="g">&lt;KeyboardAvoidingView</span>',
+      '  <span class="a">style</span>={{ flex: 1 }}',
+      '  <span class="q">'+typed+'</span>'+(blink||t<2.6?'<span class="caret" style="background:#ccc;height:40px;vertical-align:-6px"></span>':''),
+      '<span class="g">&gt;</span>',
+      '  <span class="g">&lt;CartItems</span> <span class="g">/&gt;</span>',
+      '  <span class="g">&lt;DeliveryNote</span> <span class="g">/&gt;</span>',
+      '  <span class="g">&lt;PayButton</span> <span class="g">/&gt;</span>',
+      '<span class="g">&lt;/KeyboardAvoidingView&gt;</span>'];
+    document.getElementById('codeTxt').innerHTML=L.map((l,i)=>'<span class="ln'+(i===2?' hi':'')+'"><i>'+(21+i)+'</i>'+l+'</span>').join(''); return; }
+  if(mode==='checkfix'){ show('sim'); pill('14 / 60 min left'); const p=ease(cl((t-0.8)/0.6,0,1));
+    const s=document.getElementById('simScr'); s.innerHTML=coHTML(Math.round(600*(1-p)));
+    const q=(sel,fn)=>s.querySelectorAll(sel).forEach(fn);
+    q('.hd',e=>e.style.padding='88px 44px 12px'); q('.it',e=>{e.style.margin='8px 44px';e.style.padding='20px 28px'}); q('.lab',e=>e.style.margin='18px 44px 10px'); q('.fld',e=>e.style.height='84px');
+    q('.pay',e=>e.style.bottom=(90+Math.round(490*p))+'px'); return; }
+  if(mode==='order'){ show('sim'); pill('14 / 60 min left'); const p=ease(cl((t-0.2)/0.5,0,1));
+    document.getElementById('simScr').innerHTML='<div class="ok"><div class="c" style="transform:scale('+(0.6+0.4*p)+');opacity:'+p+'">✓</div><div class="h">Order confirmed</div><div class="p">Fathima\'s Kitchen<br>Brownie box ×2 · Plum cake<br>₹1,550</div></div>'; return; }
+  return _r3(mode,t);
 };
 
 </script></body></html>
