@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-13",
- "next_part": 4,
+ "next_part": 5,
  "characters": {
   "Anu": "junior developer in a small room in Kochi, works late, laptop",
   "Hari": "senior developer (Hari chettan), calm mentor, appears by phone/at the desk"
@@ -64,6 +64,23 @@
    "thumb": "pipeline_v2/thumb_p3.html",
    "clip_map": "studio-mcp-data/output/clips/p03_shNN.mp4 (shA = shot 02; use sh14b for shot 14)",
    "note": "Shot P3-11 (Arjun line 'ഇപ്പോ കാണാം. Pay button മുകളിൽ.') dropped: Flow refused/failed it 3 times; replaced by shot 09 reaction after the checkout insert. The 11 Dec one-off trigger never ran (needed the computer)."
+  },
+  "4": {
+   "title": "ചായക്കടയിലെ iPhone",
+   "status": "delivered_awaiting_approval",
+   "delivered": "2026-12-13",
+   "duration_s": 76.6,
+   "clips": 11,
+   "credits_used": 264,
+   "flow_credits_left": 522,
+   "flow_reset": "2027-01-11 23:08 (as shown in Flow)",
+   "script": "bible sections 14-15",
+   "edl": "pipeline_v2/assemble_p4.py",
+   "inserts": "pipeline_v2/inserts.html modes build, review, apporder, about, end4",
+   "thumb": "pipeline_v2/thumb_p4.html",
+   "clip_map": "studio-mcp-data/output/clips/p04_shNN.mp4 (NN = shot number); recap reuses p03_sh14b",
+   "video_on_laptop": "studio-mcp-data/output/Mac Illathe - Chayakkadayile iPhone.mp4 (and thumbnail .jpg)",
+   "note": "Last part of the Mac ഇല്ലാതെ arc: the next run must research a new technology launched in the last 30 days, plan a new 4-part series with new characters in the bible, then make its Part 1."
   }
  },
  "current_series": {

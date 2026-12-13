@@ -234,4 +234,53 @@ window.render=function(mode,t){
   return _r3(mode,t);
 };
 
+</script>
+<script>
+/* ---- Part 4 ---- */
+(function(){
+const st=document.createElement('style');st.textContent=`
+#rev{background:#0E1116}
+#rev .box{position:absolute;left:90px;right:90px;top:660px;background:#161B22;border:1px solid #2A313A;border-radius:30px;padding:60px 54px}
+#rev .a1{font:700 52px JK;color:#E6EDF3}#rev .a2{font:400 32px JK;color:#7D8590;margin-top:10px}
+#rev .st{margin-top:56px;display:flex;align-items:center;gap:24px;font:600 46px JK}
+#rev .dot{width:30px;height:30px;border-radius:50%}
+#app{background:#FAF6F1;color:#2B1D16}
+#app .status{color:#2B1D16}
+#app .hd{padding:40px 54px 30px;font:700 68px PF}
+#app .card{margin:20px 54px;background:#fff;border-radius:34px;padding:42px;box-shadow:0 4px 20px rgba(0,0,0,.06)}
+#app .big{height:520px;border-radius:26px;background:radial-gradient(circle at 50% 56%,#7a4a33 0 150px,#C8735A 152px 170px,transparent 172px),linear-gradient(160deg,#F7E3D4,#EFC9B2);display:flex;justify-content:center}
+#app .n{margin-top:36px;font:700 52px JK}#app .m{margin-top:14px;font:400 36px/1.6 JK;color:#8A7466}
+#app .okbar{position:absolute;left:54px;right:54px;bottom:150px;height:140px;border-radius:34px;background:#2F7D4F;color:#fff;font:700 46px JK;display:flex;align-items:center;justify-content:center}
+#app .row{display:flex;justify-content:space-between;padding:38px 0;border-bottom:2px solid #F0E8E1;font:500 40px JK}
+#app .row span{color:#8A7466}
+#app .logo{width:230px;height:230px;border-radius:56px;margin:90px auto 36px;background:linear-gradient(135deg,#F3C9A8,#C8735A);color:#fff;font:700 130px PF;display:flex;align-items:center;justify-content:center}
+#app .dev{margin:60px 54px 0;text-align:center;font:700 60px JK;background:#fff;border-radius:34px;padding:52px 30px;border:4px solid #C8735A}
+`;document.head.appendChild(st);
+const mk=id=>{const d=document.createElement('div');d.className='scene';d.id=id;document.body.appendChild(d);return d};
+const rev=mk('rev'), app=mk('app');
+rev.innerHTML='<div class="box"><div class="a1">Fathima\'s Kitchen</div><div class="a2">iOS · Version 1.0 · App Review</div><div class="st"><div class="dot" id="rd"></div><span id="rt"></span></div></div>';
+const BAR='<div class="status"><span>10:24</span><span>●●● 5G ▮</span></div>';
+const prev=window.render;
+window.render=function(mode,t){
+  if(mode==='build'){ show('term');
+    const A='eas build --platform ios', B='eas submit --platform ios';
+    const P='<span class="ps">PS C:\\Users\\arjun\\fathimas-kitchen&gt;</span> ';
+    const car='<span class="caret" style="background:#ccc;height:50px"></span>';
+    const na=Math.floor(cl((t-0.2)/1.2,0,1)*A.length), nb=Math.floor(cl((t-2.4)/1.2,0,1)*B.length);
+    let h=P+'<span class="cmd">'+A.slice(0,na)+'</span>'+(t<1.6?car:'');
+    if(t>=2.0) h+='\n<span style="color:#3FB950">✓ Build finished</span>\n\n'+P+'<span class="cmd">'+B.slice(0,nb)+'</span>'+(t<3.8?car:'');
+    if(t>=4.0) h+='\n<span style="color:#3FB950">✓ Uploaded to App Store Connect</span>';
+    document.getElementById('termTxt').innerHTML=h; return; }
+  if(mode==='review'){ show('rev'); const ok=t>=2.0;
+    document.getElementById('rd').style.background=ok?'#3FB950':'#D29922';
+    const r=document.getElementById('rt'); r.textContent=ok?'Approved':'Waiting for Review'; r.style.color=ok?'#3FB950':'#D29922'; return; }
+  if(mode==='apporder'){ show('app'); const p=ease(cl((t-1.0)/0.5,0,1));
+    app.innerHTML=BAR+'<div class="hd">Fathima\'s Kitchen</div><div class="card"><div class="big"></div><div class="n">Birthday cake · 1 kg</div><div class="m">Deliver to: Kakkanad, Kochi<br>Tomorrow, 5:00 pm</div></div><div class="okbar" style="opacity:'+p+';transform:translateY('+((1-p)*60)+'px)">✓ Order placed</div>'; return; }
+  if(mode==='about'){ show('app'); const z=1+0.06*cl(t/4,0,1); const g=cl((t-1.0)/0.6,0,1);
+    app.innerHTML=BAR+'<div style="transform:scale('+z+');transform-origin:50% 72%"><div class="hd">‹ About</div><div class="logo">F</div><div style="text-align:center;font:700 54px JK">Fathima\'s Kitchen</div><div style="text-align:center;font:400 36px JK;color:#8A7466;margin-top:12px">Version 1.0</div><div class="dev" style="box-shadow:0 0 0 '+(g*14)+'px rgba(200,115,90,.18)">Developed by Arjun R.</div></div>'; return; }
+  if(mode==='end4'){ show('end'); const e1=document.getElementById('e1'), e2=document.getElementById('e2'); e1.style.display='none'; e2.style.display='block';
+    e2.style.opacity=ease(cl((t-0.3)/0.9,0,1)); document.getElementById('er').style.width=(ease(cl((t-0.8)/0.9,0,1))*300)+'px'; return; }
+  return prev(mode,t);
+};
+})();
 </script></body></html>
